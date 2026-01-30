@@ -1,0 +1,443 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aboreto&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aboreto&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Geist:wght@100..900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    font-family: "EB Garamond", sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.header {
+    padding: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #44423E;
+    opacity: 80%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.log {
+    gap: 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+}
+
+.href {
+    display: flex;
+    gap: 40px;
+    padding-right: 100px;
+}
+
+.href a {
+    color: white;
+}
+
+.h1 {
+    font-family: "Aboreto", sans-serif;
+    margin-top: 80px;
+}
+
+h1 {
+    font-size: 150px;
+}
+
+.text {
+    position: relative;
+}
+
+.tx {
+    bottom: 300px;
+    left: 370px;
+    color: white;
+    font-size: 35px;
+    text-align: center;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    position: absolute;
+}
+
+.text .image {
+
+    width: 1282px;
+    height: auto;
+}
+
+.boxes {
+    position: relative;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    display: grid;
+    gap: 15px;
+    grid-template-areas:
+        "box1 box2"
+        "box1 box2"
+        "box3 box4"
+        "box3 box4";
+    width: 900px;
+    height: 1200px;
+}
+
+.box {
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: beige;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.box:hover {
+    cursor: pointer;
+    opacity: 80%;
+    transition: 0.1s;
+}
+
+.boxes .our a {
+    left: 150px;
+    top: 250px;
+    z-index: 1;
+    background-position: center;
+    font-size: 25px;
+    position: absolute;
+    color: white;
+}
+
+.boxes .details a {
+    left: 600px;
+    top: 250px;
+    font-size: 25px;
+    z-index: 1;
+    position: absolute;
+    color: white;
+}
+
+.boxes .rsvp a {
+    left: 175px;
+    top: 850px;
+    z-index: 1;
+    position: absolute;
+    font-size: 25px;
+    color: white;
+}
+
+.boxes .regis a {
+    left: 620px;
+    top: 850px;
+    z-index: 1;
+    font-size: 25px;
+    position: absolute;
+    color: white;
+}
+
+button {
+    font-family: "Geist", sans-serif;
+    background-color: #7D7662;
+    border: none;
+    color: white;
+    font-size: 15px;
+    width: 550px;
+    height: 65px;
+    border-radius: 40px;
+}
+
+button:hover {
+    background-color: #44423E;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.txt {
+    font-family: "Aboreto", sans-serif;
+    margin-top: 0;
+    gap: 20px;
+    font-size: 35px;
+    width: 1283px;
+    height: 400px;
+    background-color: #E1DBCB;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.footer {
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+.footer .image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.tex strong {
+    font-family: "Aboreto", sans-serif;
+}
+
+.tex {
+    left: 310px;
+    bottom: 380px;
+    position: absolute;
+    color: white;
+    gap: 40px;
+    line-height: 1.5;
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+img {
+    width: 500px;
+}
+
+.logo {
+    width: 60px;
+}
+
+.log0 {
+    width: 45px;
+}
+
+@media screen and (max-width: 580px) {
+    body {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .header {
+        padding: 10px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #44423E;
+        opacity: 80%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+    }
+
+    .log {
+        gap: 30px;
+        color: white;
+        padding: 20px;
+        font-size: 15px;
+    }
+
+    .href {
+        display: flex;
+        gap: 20px;
+
+        padding-right: 50px;
+    }
+
+    .href a {
+        color: white;
+        font-size: 13px;
+    }
+
+    .h1 {
+        margin-top: 80px;
+        padding: 100px;
+    }
+
+    h1 {
+        font-size: 47px;
+    }
+
+    .text {
+        position: relative;
+        margin-bottom: 30px;
+    }
+
+    .tx {
+        bottom: 300px;
+        left: 400px;
+        color: white;
+        font-size: 30px;
+        text-align: center;
+        line-height: 1.5;
+        gap: 20px;
+        position: absolute;
+    }
+
+    .text .image {
+
+        width: 1282px;
+        height: auto;
+    }
+
+    .boxes {
+        position: relative;
+        margin-top: 25px;
+        margin-bottom: 25px;
+        gap: 15px;
+        grid-template-areas:
+            "box1 box1"
+            "box2 box2"
+            "box3 box3"
+            "box4 box4";
+        width: 500px;
+        height: 2100px;
+        gap: 40px;
+    }
+
+    .box {
+        overflow: hidden;
+        border-radius: 20px;
+        background-color: beige;
+    }
+
+    .box:hover {
+        cursor: pointer;
+        opacity: 80%;
+        transition: 0.1s;
+    }
+
+    .boxes .our a {
+        left: 130px;
+        top: 200px;
+        z-index: 1;
+        background-position: center;
+        font-size: 45px;
+        position: absolute;
+        color: white;
+    }
+
+    .boxes .details a {
+        left: 110px;
+        top: 720px;
+        font-size: 45px;
+        z-index: 1;
+        position: absolute;
+        color: white;
+    }
+
+    .boxes .rsvp a {
+        left: 190px;
+        top: 1250px;
+        z-index: 1;
+        position: absolute;
+        font-size: 45px;
+        color: white;
+    }
+
+    .boxes .regis a {
+        left: 150px;
+        top: 1750px;
+        z-index: 1;
+        font-size: 45px;
+        position: absolute;
+        color: white;
+    }
+
+    button {
+        font-family: "Geist", sans-serif;
+        background-color: #7D7662;
+        border: none;
+        color: white;
+        font-size: 15px;
+        width: 350px;
+        height: 65px;
+        border-radius: 40px;
+    }
+
+    button:hover {
+        background-color: #44423E;
+        transition: 0.5s;
+        cursor: pointer;
+    }
+
+    .txt {
+        margin-top: 0;
+        gap: 20px;
+        font-size: 40px;
+        width: 1283px;
+        height: 500px;
+    }
+
+    .footer {
+        margin: 0;
+        padding: 0;
+        position: relative;
+    }
+
+    .footer .image {
+        display: block;
+        width: 100%;
+        height: 800px;
+    }
+
+    .tex strong {
+        font-family: "Aboreto", sans-serif;
+    }
+
+    .tex {
+        left: 30px;
+        bottom: 190px;
+        position: absolute;
+        color: white;
+        gap: 40px;
+        line-height: 1.5;
+        font-size: 22px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    img {
+        width: 500px;
+    }
+
+    .logo {
+        width: 70px;
+    }
+
+    .log0 {
+        width: 35px;
+    }
+}

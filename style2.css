@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aboreto&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aboreto&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Geist:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aboreto&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    font-family: "EB Garamond", sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: visible;
+}
+
+.header {
+    padding: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #44423E;
+    opacity: 80%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.log {
+    gap: 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+}
+
+.href {
+    display: flex;
+    gap: 40px;
+    padding-right: 100px;
+}
+
+.href a {
+    color: white;
+}
+
+.ph {
+    transform: rotate(5deg);
+    border-radius: 5px;
+    margin-top: 250px;
+    width: 480px;
+    margin-bottom: 45px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 60px;
+    font-family: "Aboreto", sans-serif;
+}
+
+.text {
+    font-size: 30px;
+    margin-bottom: 80px;
+}
+
+.text2 {
+    font-size: 30px;
+    margin-bottom: 80px;
+}
+
+.image {
+    position: relative;
+    width: 300px;
+}
+
+.img1 {
+    position: absolute;
+    right: 100px;
+    display: block;
+    width: 100%;
+    border-radius: 5px;
+    transform: rotate(-5deg);
+}
+
+.img2 {
+    position: absolute;
+    top: 240px;
+    left: 50px;
+    width: 100%;
+    margin-bottom: 5px;
+    transform: rotate(5deg);
+    z-index: 10;
+}
+
+.text3 {
+    margin-top: 700px;
+    font-size: 30px;
+    margin-bottom: 50px;
+}
+
+.text4 {
+    margin-right: 200px;
+    font-size: 30px;
+    margin-bottom: 80px;
+}
+
+button {
+    font-family: "Geist", sans-serif;
+    background-color: #7D7662;
+    border: none;
+    color: white;
+    font-size: 15px;
+    width: 500px;
+    height: 65px;
+    border-radius: 40px;
+    margin-bottom: 100px;
+}
+
+button:hover {
+    background-color: #44423E;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.txt {
+    font-family: "Aboreto", sans-serif;
+    margin-top: 0;
+    gap: 20px;
+    font-size: 30px;
+    width: 1283px;
+    height: 300px;
+    background-color: #E1DBCB;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
